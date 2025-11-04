@@ -1,0 +1,12 @@
+v 3
+d Package: clusterpowermax
+d Title: Routine to find maximum power in a cluster RCT subject to cost constraints.
+d Author: Brendon McConnell <brendon.mcconnell@gmail.com>
+d URL: https://github.com/brendonmcconnell/clusterpowermax
+d Requires: Stata 17
+d Description: Implements clusterpowermax used in "More Powerful Cluster Randomized Control Trials" by Brendon McConnell and Marcos Vera-Hernandez. 
+
+F ado/base/clusterpowermax.ado
+F help/clusterpowermax.sthlp
+
+H clusterpowermax
